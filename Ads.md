@@ -1,4 +1,3 @@
-# Ads
 This app uses ads to support development. It is based on [Google Admob](https://apps.admob.com/) platform.
 
 The Admob app ID is not present on this repository for security reasons.
