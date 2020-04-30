@@ -4,3 +4,4 @@
 
 **Concepts**
 * [Ads](https://github.com/marco97pa/punti-burraco/wiki/Ads)
+* [In app purchas](https://github.com/marco97pa/punti-burraco/wiki/In-app-purchase)
