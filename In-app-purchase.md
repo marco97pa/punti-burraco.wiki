@@ -1,0 +1,1 @@
+Since 2017 the app has been open-source, free and without ads
