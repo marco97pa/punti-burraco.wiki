@@ -31,9 +31,12 @@
     <string name="admob_pub_id" translatable="false">pub_id_copied_from_Admob_account_settings</string>
     <string name="admob_2players_unit_id" translatable="false">@string/test_ad_unit_id</string>
     <string name="admob_3players_unit_id" translatable="false">@string/test_ad_unit_id</string>
+    <string name="google_play_license_key" translatable="false">license_key_from_play_store</string>
+    <string name="in_app_pro_version" translatable="false">in_app_purchase_id</string>
 </resources>
 ```
 7. Save all and you are ready
+8. Note that the app will build, but will crash if you try to open the UpgradeActivity: you should also add a license key from Google Play and in-app purchase id to be able to use the UI to buy the PRO version
 
 ## Submitting Pull Request
 
